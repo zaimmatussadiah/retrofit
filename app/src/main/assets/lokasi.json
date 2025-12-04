@@ -1,0 +1,14 @@
+[
+  { "code" : "33.74.06.1009", "name" : "Pedurungan Lor"},
+  { "code" : "33.74.06.1008", "name" : "Pedurungan Kidul"},
+  { "code" : "33.74.05.1010", "name" : "Bangetayu Kulon"},
+  { "code" : "33.74.05.1011", "name" : "Bangetayu Wetan"},
+  { "code" : "33.74.10.1005", "name" : "Kranas"},
+  { "code" : "33.74.10.1006", "name" : "Tembalang"},
+  { "code" : "33.74.10.1007", "name" : "Jangli"},
+  { "code" : "33.74.10.1008", "name" : "Tandang"},
+  { "code" : "33.74.10.1009", "name" : "Kedungmundu"},
+  { "code" : "33.74.10.1010", "name" : "Sendangguso"},
+  { "code" : "33.74.10.1011", "name" : "Sendangmulyo"},
+  { "code" : "33.74.10.1012", "name" : "Sambiroto"}
+]
